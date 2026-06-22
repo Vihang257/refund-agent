@@ -1,0 +1,272 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "name": "Alice Smith",
+    "email": "alice@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 139.99,
+    "orders": [
+      {
+        "order_id": "ORD-1001",
+        "item_name": "Wireless Headphones",
+        "price": 89.99,
+        "delivery_date": "2026-06-10",
+        "status": "refunded",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-002",
+    "name": "Bob Jones",
+    "email": "bob@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 45.0,
+    "orders": [
+      {
+        "order_id": "ORD-1002",
+        "item_name": "Mechanical Keyboard",
+        "price": 120.0,
+        "delivery_date": "2026-04-15",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-003",
+    "name": "Charlie Brown",
+    "email": "charlie@email.com",
+    "tier": "VIP",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1003",
+        "item_name": "Premium Coffee Maker",
+        "price": 95.0,
+        "delivery_date": "2026-06-12",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-004",
+    "name": "Diana Prince",
+    "email": "diana@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1004",
+        "item_name": "Designer Sunglasses",
+        "price": 150.0,
+        "delivery_date": "2026-06-15",
+        "status": "delivered",
+        "condition": "opened",
+        "is_final_sale": true
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-005",
+    "name": "Ethan Hunt",
+    "email": "ethan@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1005",
+        "item_name": "Smart Watch",
+        "price": 199.99,
+        "delivery_date": "2026-06-14",
+        "status": "delivered",
+        "condition": "damaged_on_arrival",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-006",
+    "name": "Fiona Gallagher",
+    "email": "fiona@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 280.0,
+    "orders": [
+      {
+        "order_id": "ORD-1006",
+        "item_name": "Leather Boots",
+        "price": 60.0,
+        "delivery_date": "2026-06-16",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-007",
+    "name": "George Clark",
+    "email": "george@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1007",
+        "item_name": "Pro Gaming Chair",
+        "price": 250.0,
+        "delivery_date": "2026-06-17",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-008",
+    "name": "Hannah Abbott",
+    "email": "hannah@email.com",
+    "tier": "VIP",
+    "lifetime_refunds": 10.0,
+    "orders": [
+      {
+        "order_id": "ORD-1008",
+        "item_name": "Electric Toothbrush",
+        "price": 140.0,
+        "delivery_date": "2026-06-11",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-009",
+    "name": "Ian Malcolm",
+    "email": "ian@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1009",
+        "item_name": "Binoculars",
+        "price": 45.0,
+        "delivery_date": "2026-06-08",
+        "status": "shipped",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-010",
+    "name": "Julia Roberts",
+    "email": "julia@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1010",
+        "item_name": "Matte Lipstick Set",
+        "price": 35.0,
+        "delivery_date": "2026-06-05",
+        "status": "delivered",
+        "condition": "opened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-011",
+    "name": "Kevin Bacon",
+    "email": "kevin@email.com",
+    "tier": "VIP",
+    "lifetime_refunds": 350.0,
+    "orders": [
+      {
+        "order_id": "ORD-1011",
+        "item_name": "Bluetooth Speaker",
+        "price": 75.0,
+        "delivery_date": "2026-06-18",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-012",
+    "name": "Laura Croft",
+    "email": "laura@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1012",
+        "item_name": "Survival Backpack",
+        "price": 110.0,
+        "delivery_date": "2026-05-18",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-013",
+    "name": "Michael Scott",
+    "email": "michael@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 150.0,
+    "orders": [
+      {
+        "order_id": "ORD-1013",
+        "item_name": "World's Best Boss Mug",
+        "price": 15.0,
+        "delivery_date": "2026-06-18",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-014",
+    "name": "Nancy Drew",
+    "email": "nancy@email.com",
+    "tier": "VIP",
+    "lifetime_refunds": 20.0,
+    "orders": [
+      {
+        "order_id": "ORD-1014",
+        "item_name": "Magnifying Glass Pro",
+        "price": 55.0,
+        "delivery_date": "2026-06-19",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  },
+  {
+    "customer_id": "CUST-015",
+    "name": "Oscar Martinez",
+    "email": "oscar@email.com",
+    "tier": "Regular",
+    "lifetime_refunds": 0.0,
+    "orders": [
+      {
+        "order_id": "ORD-1015",
+        "item_name": "Accounting Software Kit",
+        "price": 299.99,
+        "delivery_date": "2026-06-19",
+        "status": "delivered",
+        "condition": "unopened",
+        "is_final_sale": false
+      }
+    ]
+  }
+]
