@@ -154,6 +154,6 @@ To demonstrate the agent's logic during your Loom video walkthrough, you can exe
 * **Input to Type**: `"Hi, my name is Oscar Martinez. Can I get a refund for order ORD-1015? My email is oscar@email.com."`
 * **Behind the Scenes**:
   1. Agent executes `lookup_order` for `ORD-1015`.
-  2. Confirms delivery is within 30 days and unopened, but notes the price is `$299.99` and Oscar is a **Regular** tier customer.
+  2. Confirms delivery is within 30 days and unopened, but notes the price is `$299.99` and Oscar is a **Regular** tier customer
   3. Evaluates Rule 4, which limits Regular automated approvals to `$200.00`.
   4. Halts the payout execution and responds that it is generating an escalation ticket to a human manager.
